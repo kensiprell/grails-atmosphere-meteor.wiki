@@ -1,0 +1,1 @@
+Welcome to the grails-atmosphere2 wiki!
