@@ -1,1 +1,1 @@
-Welcome to the grails-atmosphere2 wiki!
+Welcome to the grails-atmosphere-meteor wiki!
