@@ -1,5 +1,9 @@
 See the [Planned Changes](https://github.com/kensiprell/grails-atmosphere-meteor/wiki/Planned-Changes) page for what I have planned.
 
+Version 0.5.1, 16 June 2013:
+
+* Fixed bugs in _Install-groovy. Plugin should now update dependencies in the application's BuildConfig.groovy.
+
 Version 0.5.0, 16 June 2013:
 * Updated atmosphere-runtime from 1.0.13 to 1.1.0.RC4.
 
@@ -8,10 +12,5 @@ Version 0.5.0, 16 June 2013:
 * Removed all non-plugin related items from the plugin. It can no longer be run as a standalone app.
 
 * Created a sample app [grails-atmosphere-meteor-sample](https://github.com/kensiprell/grails-atmosphere-meteor-sample) to demonstrate how the plugin works.
-
-Version 0.5.1, 16 June 2013:
-
-* Fixed bugs in _Install-groovy. Plugin should now update dependencies in the application's BuildConfig.groovy.
-
 
 
