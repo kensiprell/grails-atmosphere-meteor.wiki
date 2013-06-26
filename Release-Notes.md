@@ -1,5 +1,19 @@
 See the [Planned Changes](https://github.com/kensiprell/grails-atmosphere-meteor/wiki/Planned-Changes) page for what I have planned.
 
+Version 0.5.2, 26 June 2013:
+
+* Major improvements and variety in the [sample application](https://github.com/kensiprell/grails-atmosphere-meteor-sample)
+
+* Servlets are now registered with async-supported = true
+
+* Updated AtmosphereResources.groovy with modules for atmosphere.js and jquery.atmosphere.js
+
+* Removed jquery plugin dependency
+
+* Removed resources plugin dependency
+
+* Removed initParam org.atmosphere.cpr.CometSupport.maxInactiveActivity
+
 Version 0.5.1, 16 June 2013:
 
 * Fixed bugs in _Install-groovy. Plugin should now update dependencies in the application's BuildConfig.groovy.
@@ -12,5 +26,4 @@ Version 0.5.0, 16 June 2013:
 * Removed all non-plugin related items from the plugin. It can no longer be run as a standalone app.
 
 * Created a sample app [grails-atmosphere-meteor-sample](https://github.com/kensiprell/grails-atmosphere-meteor-sample) to demonstrate how the plugin works.
-
 
