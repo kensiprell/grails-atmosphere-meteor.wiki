@@ -8,6 +8,8 @@ Version 0.5.2, 26 June 2013:
 
 * Updated AtmosphereResources.groovy with modules for atmosphere.js and jquery.atmosphere.js
 
+* Added interceptors to the default AtmosphereMeteorConfig.groovy
+
 * Removed jquery plugin dependency
 
 * Removed resources plugin dependency
