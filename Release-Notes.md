@@ -1,5 +1,12 @@
 See the [Planned Changes](https://github.com/kensiprell/grails-atmosphere-meteor/wiki/Planned-Changes) page for what I have planned.
 
+Version 0.5.3, 29 June 2013:
+
+* Fixed issue with long-polling and socket.push losing the suspended connection. Your existing doGet and doPost methods will need updating. See the [sample application](https://github.com/kensiprell/grails-atmosphere-meteor-sample), especially ChatMeteorHandler.groovy, for how to do it.
+
+* ApplicationContextHolder is now available in the plugin's parent application without having to configure it in grails-app/conf/spring/resources.groovy.
+
+
 Version 0.5.2, 26 June 2013:
 
 * Major improvements and variety in the [sample application](https://github.com/kensiprell/grails-atmosphere-meteor-sample)
