@@ -1,5 +1,9 @@
 See the [Planned Changes](https://github.com/kensiprell/grails-atmosphere-meteor/wiki/Planned-Changes) page for what I have planned.
 
+Version 0.5.4, 30 June 2013:
+
+* Fixed doWithSpring bug.
+
 Version 0.5.3, 29 June 2013:
 
 * Fixed issue with long-polling and socket.push losing the suspended connection. Your existing doGet and doPost methods will need updating. See the [sample application](https://github.com/kensiprell/grails-atmosphere-meteor-sample), especially [ChatMeteorHandler.groovy](https://github.com/kensiprell/grails-atmosphere-meteor-sample/blob/master/grails-app/atmosphere/org/grails/plugins/atmosphere_meteor_sample/ChatMeteorHandler.groovy), for how to do it.
