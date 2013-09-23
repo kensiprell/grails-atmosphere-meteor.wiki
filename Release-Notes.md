@@ -1,5 +1,13 @@
 See the [Planned Changes](https://github.com/kensiprell/grails-atmosphere-meteor/wiki/Planned-Changes) page for what I have planned.
 
+Version 0.6.0, 23 September 2013:
+
+* Atmosphere 2.0.0
+
+* Grails 2.3.0
+
+* Added disconnect listener to [sample application](https://github.com/kensiprell/grails-atmosphere-meteor-sample/blob/master/grails-app/atmosphere/org/grails/plugins/atmosphere_meteor_sample/ChatMeteorHandler.groovy).
+
 Version 0.5.4, 30 June 2013:
 
 * Fixed doWithSpring bug.
