@@ -1,5 +1,13 @@
 See the [Planned Changes](https://github.com/kensiprell/grails-atmosphere-meteor/wiki/Planned-Changes) page for what I have planned.
 
+Version 0.6.1, 11 October 2013:
+
+* Atmosphere 2.0.1
+
+* Fixed [issue #24](https://github.com/kensiprell/grails-atmosphere-meteor/issues/24)
+
+* Stopped supporting Grails versions older than 2.1.0
+
 Version 0.6.0, 23 September 2013:
 
 * Atmosphere 2.0.0
