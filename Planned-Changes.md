@@ -1,1 +1,1 @@
-Improve _Install.groovy for better dependency resolution.
+Add update-atmosphere-meteor-javascript script to update the plugin's Atmosphere Javascript files without requiring a plugin update.
