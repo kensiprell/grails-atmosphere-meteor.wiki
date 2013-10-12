@@ -1,1 +1,0 @@
-Add update-atmosphere-meteor-javascript script to update the plugin's Atmosphere Javascript files without requiring a plugin update.
