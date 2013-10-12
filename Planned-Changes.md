@@ -1,1 +1,1 @@
-Add an HTTP event listener to detect session timeouts and notify chat users.
+* Add an HTTP event listener to detect session timeouts and notify chat users.
