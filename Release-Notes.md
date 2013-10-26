@@ -4,7 +4,7 @@ Version 0.7.0, 26 October 2013
 
 * Uses atmosphere-runtime-native instead of atmosphere-runtime
 
-* Supports Jetty 8 [issue # 25](https://github.com/kensiprell/grails-atmosphere-meteor/issues/25)
+* Supports Jetty 8 ([issue # 25](https://github.com/kensiprell/grails-atmosphere-meteor/issues/25))
 
 * Supports Grails 2.3.1
 
