@@ -1,5 +1,19 @@
 See the [Planned Changes](https://github.com/kensiprell/grails-atmosphere-meteor/wiki/Planned-Changes) page for what I have planned.
 
+Version 0.7.0, 26 October 2013
+
+* Uses atmosphere-runtime-native instead of atmosphere-runtime
+
+* Supports Jetty 8
+
+* Supports Grails 2.3.1
+
+* Added logging for MeteorServlet artifact
+
+* Plugin now makes only minor changes to BuildConfig.groovy 
+
+* Cleaned up installation process
+
 Version 0.6.2, 12 October 2013
 
 * Atmosphere 2.0.3
