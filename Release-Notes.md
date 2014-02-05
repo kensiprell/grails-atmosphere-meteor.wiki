@@ -6,7 +6,7 @@ Version 0.7.1, 5 February 2014
 
 * Updated to Atmosphere Framework version 2.1.
 
-* Reverted to atmosphere-runtime instead of atmosphere-runtime-native. See [tomcat](https://github.com/kensiprell/grails-atmosphere-meteor#tomcat) for more information.
+* Reverted to atmosphere-runtime instead of atmosphere-runtime-native. See https://github.com/kensiprell/grails-atmosphere-meteor#tomcat for more information.
 
 * Deprecated org.grails.plugins.atmosphere_meteor.ApplicationContextHolder in favor of grails.util.Holders.
 
