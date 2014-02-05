@@ -1,5 +1,17 @@
 See the [Planned Changes](https://github.com/kensiprell/grails-atmosphere-meteor/wiki/Planned-Changes) page for what I have planned.
 
+Version 0.7.1, 5 February 2014
+
+* Fixed a bug that generated this warning: Failed using comet support: org.atmosphere.container.Tomcat7AsyncSupportWithWebSocket.
+
+* Updated to Atmosphere Framework version 2.1.
+
+* Reverted to atmosphere-runtime instead of atmosphere-runtime-native. See [tomcat](https://github.com/kensiprell/grails-atmosphere-meteor#tomcat) for more information.
+
+* Deprecated org.grails.plugins.atmosphere_meteor.ApplicationContextHolder in favor of grails.util.Holders.
+
+*Added org.grails.plugins.atmosphere_meteor.AtmosphereConfigurationHolder to get the atmosphere configuration.
+
 Version 0.7.0, 26 October 2013
 
 * Uses atmosphere-runtime-native instead of atmosphere-runtime
