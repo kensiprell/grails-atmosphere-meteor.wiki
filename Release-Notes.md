@@ -10,7 +10,7 @@ Version 0.7.1, 5 February 2014
 
 * Deprecated org.grails.plugins.atmosphere_meteor.ApplicationContextHolder in favor of grails.util.Holders.
 
-*Added org.grails.plugins.atmosphere_meteor.AtmosphereConfigurationHolder to get the atmosphere configuration.
+* Added org.grails.plugins.atmosphere_meteor.AtmosphereConfigurationHolder to get the atmosphere configuration.
 
 Version 0.7.0, 26 October 2013
 
