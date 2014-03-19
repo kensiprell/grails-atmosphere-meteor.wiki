@@ -1,5 +1,3 @@
-### Jetty
-
 The current [Jetty Plugin](http://www.grails.org/plugins/jetty) installs Jetty 7 with the Servlet 2.5 API, and the plugin requires the Servlet 3.0 API. Functional tests and the run-war command fail with the Jetty Plugin and Grails 2.3. The atmosphere-meteor plugin automatically resolves the issues with functional testing and the run-war command.
  
 You can update your Jetty version by modifying your BuildConfig.groovy:
