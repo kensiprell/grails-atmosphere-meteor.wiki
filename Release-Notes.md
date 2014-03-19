@@ -1,4 +1,10 @@
-See the [Planned Changes](https://github.com/kensiprell/grails-atmosphere-meteor/wiki/Planned-Changes) page for what I have planned.
+Version 0.8.0, 19 March 2014
+
+* Plugin supports both the asset-pipeline and resources plugins.
+
+* Plugin no longer makes changes in the parent app’s BuildConfig.groovy. However, it does check for breaking configuration options in the parent app and logs an error and prints an error message to the console.
+
+* Plugin no longer puts AtmosphereMeteorResources.groovy in the app’s grails-app/conf directory; however, the modules are still available.
 
 Version 0.7.1, 5 February 2014
 
