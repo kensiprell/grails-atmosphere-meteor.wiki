@@ -21,4 +21,4 @@ b) Programmatic Configuration. See http://www.hazelcast.org/docs/2.1/manual/html
 
 Replace DefaultBroadcaster usage in your code.
 
-Contributed by https://github.com/oleg-gumeniuk.
+Contributed by [oleg-gumeniuk](https://github.com/oleg-gumeniuk).
