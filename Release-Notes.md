@@ -1,3 +1,7 @@
+Version 0.8.1, 24 March 2014
+
+* Fixed bug whereby a configuration check for "grails.tomcat.nio" results in an NPE.
+
 Version 0.8.0, 19 March 2014
 
 * Plugin supports both the asset-pipeline and resources plugins.
