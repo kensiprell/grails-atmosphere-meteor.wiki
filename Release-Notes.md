@@ -1,3 +1,7 @@
+Version 0.8.2, 25 March 2014
+
+* Fixed [issue #33](https://github.com/kensiprell/grails-atmosphere-meteor/issues/33).
+
 Version 0.8.1, 24 March 2014
 
 * Fixed bug whereby a configuration check for "grails.tomcat.nio" results in an NPE.
