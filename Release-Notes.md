@@ -1,3 +1,7 @@
+Version 0.8.3, 2 April 2014
+
+* Fixed [issue #34](https://github.com/kensiprell/grails-atmosphere-meteor/issues/34): plugin (atmosphere-runtime 2.1.2) now works with Tomcat 7.0.52 and 8
+
 Version 0.8.2, 25 March 2014
 
 * Fixed [issue #33](https://github.com/kensiprell/grails-atmosphere-meteor/issues/33).
