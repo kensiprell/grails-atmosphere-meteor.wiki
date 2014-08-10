@@ -1,3 +1,11 @@
+Version 0.9.0, 10 August 2014
+
+* Fixed [issue #38](https://github.com/kensiprell/grails-atmosphere-meteor/issues/38)
+* Updated to atmosphere-runtime 2.2.0
+* Added AtmosphereConfigurationHolder.framework
+* Added AtmosphereMeteorService.broadcast()
+* Built with Grails 2.4.3
+
 Version 0.8.5, 9 July 2014
 
 * Fixed [issue #36](https://github.com/kensiprell/grails-atmosphere-meteor/issues/36)
