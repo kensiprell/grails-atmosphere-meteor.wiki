@@ -1,3 +1,7 @@
+Version 0.9.2, 14 August 2014
+
+* Fixed [issue #42](https://github.com/kensiprell/grails-atmosphere-meteor/issues/42)
+
 Version 0.9.1, 14 August 2014
 
 * Fixed [issue #41](https://github.com/kensiprell/grails-atmosphere-meteor/issues/41)
