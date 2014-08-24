@@ -1,3 +1,14 @@
+
+Version 1.0.0, 24 August 2014
+
+* Added atmosphereMeteor bean with the following properties:
+
+    framework // returns the AtmosphereFramework instance
+
+    broadcasterFactory // returns the default BroadcasterFactory instance
+* Deprecated AtmosphereConfigurationHolder.framework since the atmosphereMeteor bean makes it obsolete
+* Removed the deprecated ApplicationContextHolder class
+
 Version 0.9.2, 14 August 2014
 
 * Fixed [issue #42](https://github.com/kensiprell/grails-atmosphere-meteor/issues/42)
