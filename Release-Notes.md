@@ -1,4 +1,10 @@
 
+Version 1.0.1, 2 September2014
+
+* Fix [issue #43](https://github.com/kensiprell/grails-atmosphere-meteor/issues/43)
+
+* Improved plugin logging with “org.grails.plugins.atmosphere_meteor"
+
 Version 1.0.0, 24 August 2014
 
 * Added atmosphereMeteor bean with the following properties:
