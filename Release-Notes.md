@@ -8,8 +8,6 @@ instead of
 
 ```def atmosphereMeteor```
 
-* Updated ```atmosphere-runtime``` to 2.2.1.
-
 Version 1.0.1, 2 September2014
 
 * Fix [issue #43](https://github.com/kensiprell/grails-atmosphere-meteor/issues/43)
