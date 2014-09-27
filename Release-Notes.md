@@ -1,3 +1,7 @@
+Version 1.0.3, 27 September2014
+
+* Updated ```atmosphere-runtime``` to 2.2.1.
+
 Version 1.0.2, 27 September2014
 
 * Possible BREAKING CHANGE: Renamed the ```AtmosphereMeteorBean``` class to ```AtmosphereMeteor```. The could affect you if you were injecting the bean by type:
