@@ -1,3 +1,9 @@
+Version 1.0.4, 21 November 2014
+
+* Fixed [issue 49](https://github.com/kensiprell/grails-atmosphere-meteor/issues/49)
+
+* Updated ```atmosphere-runtime``` to 2.2.3
+
 Version 1.0.3, 27 September2014
 
 * Updated ```atmosphere-runtime``` to 2.2.1.
