@@ -1,3 +1,9 @@
+Version 1.0.5, 10 June 2015
+
+* Updated `atmosphere-runtime` to 2.3.2. Atmosphere versions 2.3.0 and 2.3.1 have a bug that prevents proper `MeteorServlet` initialization.
+
+* Changed `MeteorServlet.framework` property to a method. See the [MeteorServlet artifact](https://github.com/kensiprell/grails-atmosphere-meteor/blob/master/src/templates/artifacts/MeteorServlet.groovy#L25) for an example on how to refactor your class so it will work with Atmosphere 2.3.2.
+
 Version 1.0.4, 21 November 2014
 
 * Fixed [issue 49](https://github.com/kensiprell/grails-atmosphere-meteor/issues/49)
